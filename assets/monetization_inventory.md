@@ -1,7 +1,7 @@
 # 수익화 자산 현황 (Monetization Inventory)
 
 > SIMON AI 수익 창출팀의 **단일 출처(Single Source of Truth)**. 새 상품·게시물·입금·심사 결과가 생기면 같은 커밋에서 이 파일을 갱신한다.
-> 기준 시각: **2026-12-20 22:10 KST** · 통화: KRW / USD
+> 기준 시각: **2026-12-21 01:30 KST** · 통화: KRW / USD
 
 ## 0. 한눈에 (KPI)
 
@@ -23,7 +23,7 @@
 | kmong_scheduled | 4 |
 | payhip_live | 17 |
 | youtube_shorts_en | 12 |
-| last_updated_kst | 2026-12-20 22:10 |
+| last_updated_kst | 2026-12-21 01:30 |
 <!-- SIMON-KPI:END -->
 
 *위 블록은 `automation/n8n_slack_revenue_digest_template.json` 이 읽는 기계 판독 영역이다. `| key | value |` 한 줄 형식을 유지한다.*
@@ -144,6 +144,15 @@
 | 18 | <https://youtube.com/shorts/Ug9cZaoGLso> | 12호 Debt Payoff Planner (클리핑 재유입) | **29.80초** · 클리핑 3초 후킹 "WHICH DEBT GOES FIRST?" (스노우볼 $840 vs 어벌랜치 26.99%) · 설명란 1,272자(링크 4개·AI 고지·면책) · 고정댓글 902자(링크 4개·AI 고지·면책) · 2026-12-20 21:51 KST 공개 · 증빙 `downloads/쇼츠_1220_Payhip18_클리핑_증빙/` |
 
 - 그 밖의 영어 쇼츠 1편: <https://youtube.com/shorts/n2F9LPJjusc> ("Your 2027 goals won't fail in January…", 플래너 유입) · 유튜브 커뮤니티 게시물 1편
+
+### 3-1. 국문 쇼츠·릴스 (2026-12-20 밤 ~ 12-21 새벽)
+
+| 영상 | YouTube | Instagram 릴스 | SNS 확산 |
+|---|---|---|---|
+| 「GPT야, '돈 벌게 해줘' 하면 망해요 (진짜 되는 3줄 공식)」 29.8초 | <https://www.youtube.com/shorts/a_leSV_njAU> (12-20 23:02) | <https://www.instagram.com/p/DhLEAonxbfg/> (12-20 22:58) | Threads <https://www.threads.com/@leesunkeun1001/post/DhLHrBaMEZ3> (12-21 00:2x경, 영상) |
+| 🌌 「블랙홀에 빠지면 우주의 끝이 보인다?」 32.6초 · 우주·물리 | <https://youtube.com/shorts/VzkKqqN0gGI> (12-21 01:13) | <https://www.instagram.com/reel/DhLT8Z8ROWG/> (12-21 01:17) | Threads <https://www.threads.com/@leesunkeun1001/post/DhLU1SsgJYm> 주제 `우주` (01:25, 첫 댓글 <https://www.threads.com/@leesunkeun1001/post/DhLU9bnElkd>에 두 링크) · Facebook 릴스 <https://www.facebook.com/reel/1356443046951722> (01:28, 전체 공개 · AI 콘텐츠 레이블) |
+
+- **블랙홀 우주 쇼츠 확산 결과(2026-12-21 01:25~01:29)**: Threads 게시 · Facebook 릴스 게시 완료. **틱톡은 로그인 필요** — 원격 브라우저 `www.tiktok.com/upload`가 로그인 화면으로 이동, vault에 `tiktok.com` 로그인 없음 → 폰 업로드용 복붙 패키지 `downloads/쇼츠_1221_우주물리/틱톡_캡션_복붙용.txt`. **네이버 블로그는 원격 로그인 차단** → 복붙 패키지 `downloads/쇼츠_1221_우주물리/네이버블로그_복붙용.txt`. 증빙 `downloads/쇼츠_1221_우주물리/증빙/`(threads_1221_* · fb_1221_* · tiktok_1221_*)
 - **채널 프로필 링크 정비(2026-12-20 21:35)**: 첫 링크 **Debt Planner — $7.99** → https://payhip.com/b/zuyoB · 2번 2027 Trackers — Store → payhip.com/simonleesound · 3번 인스타그램 · 4번 여행·남원 블로그 (증빙 `downloads/유튜브_채널_프로필_링크_2026-12-20/`)
 - **남은 확인**: 조회·유입 → Payhip 클릭·판매 전환 0건 · 다음 번호 **19호**.
 
@@ -153,7 +162,7 @@
 
 - 계정: <https://www.threads.com/@leesunkeun1001> · 2026-12-20 기준 팔로워 66명
 - 운영: 정보형 글 + **첫 댓글에 Payhip 링크**. 공개 프로필에서 휴대폰 번호·카톡 ID 제거 완료(2026-12-19). 외부 제휴 링크(쿠팡 파트너스 등)는 미사용 · 쿠팡 파트너스 미가입(공무원 복무 규정 사전 문의 권고, 답 대기)
-- 게시물 9편:
+- 게시물 11편:
 
 | 글 | 링크 | 첫 댓글 Payhip |
 |---|---|---|
@@ -166,6 +175,8 @@
 | 「출산·육아 첫해 예산」 | <https://www.threads.com/@leesunkeun1001/post/DhKrTQ3mk8S> | 15호 `b/7H6MF` |
 | 「카드 두 장, 부채 상환 순서」 (12-20 21:56) | <https://www.threads.com/@leesunkeun1001/post/DhK9EdTmoyo> | 12호 `b/zuyoB` (링크 1개) |
 | 「에어비앤비·단기임대 호스트 수익·세금」 (12-20 21:59) | <https://www.threads.com/@leesunkeun1001/post/DhK9UE4Gk9n> | 17호 `b/rEPHb` · 무료팩 `b/bDuH4` |
+| 「'돈벌게 해줘' 대신 3줄공식」(영상, 12-21 00:2x경) | <https://www.threads.com/@leesunkeun1001/post/DhLHrBaMEZ3> | Payhip 링크 없음 (영상 단독) |
+| 「블랙홀에 빠지면 우주의 끝이 보인다?」(영상, 주제 `우주`, 12-21 01:25) | <https://www.threads.com/@leesunkeun1001/post/DhLU1SsgJYm> | 첫 댓글 <https://www.threads.com/@leesunkeun1001/post/DhLU9bnElkd> — YouTube Shorts · Instagram 릴스 링크 2개 (AI 고지 포함) |
 
 - 소통: 재테크·AI·경제 인기 글에 좋아요·댓글로 참여 (12-19 좋아요 8·댓글 5 → 12-20 오후 좋아요 10·댓글 5 → 12-20 저녁 좋아요 11·댓글 6·답글 1 → 12-20 밤 좋아요 10·댓글 5·답글 1) · 12-20 밤 증빙 `downloads/스레드_1220_클리핑전환_증빙/`
 - **남은 확인**: 유입·판매 0건 · 공개 게시는 사람 승인 후.
@@ -176,6 +187,8 @@
 
 | 채널 | 상태 | 비고 |
 |---|---|---|
+| **Facebook — Simon Lee** | 릴스 게시 시작 (2026-12-21 01:28) | <https://www.facebook.com/reel/1356443046951722> · 블랙홀 우주 쇼츠 · 전체 공개 · AI 콘텐츠 레이블 · 프로필 팔로워 883명 · 증빙 `downloads/쇼츠_1221_우주물리/증빙/fb_1221_*` |
+| **틱톡 · 네이버 블로그** | 로그인 필요 (원격 자동 게시 불가) | TikTok: `www.tiktok.com/upload` → 로그인 화면, vault에 `tiktok.com` 로그인 없음 → `downloads/쇼츠_1221_우주물리/틱톡_캡션_복붙용.txt` · 네이버 블로그: 원격 로그인 차단 → `downloads/쇼츠_1221_우주물리/네이버블로그_복붙용.txt` |
 | **Meshy — Build in Public** | **확정 대기 US$400** (10/10편 전원 승인) | 조회수 합 513 · 2027-01-31까지 10편 공개·무편집 유지 · 2027-03부터 PayPal 정산 · 2편이 2,000회 넘으면 편당 $40→$60 |
 | Meshy — Christmas 캠페인 | 심사 대기 (2026-12-29 09:00 KST 마감) | 「The Lantern Keeper」 `1158063` (New Game Plus) · 「Gingerbread House」 `1158065` (Christmas, 검토 중) · 「Gingerbread House Day」 `1158066` (승인) · 승인 시 100크레딧 + 조회수 최대 $400 |
 | **어도비 스톡** | 이미지 20장 최종 제출 → 10장 중 **8장 수락 · 2장 미수락** | 컨트리뷰터 `simon Lee` · W-8BEN 전자서명 제출(반영 미확인) · PayPal 정산 연결 · 수익 0 |
