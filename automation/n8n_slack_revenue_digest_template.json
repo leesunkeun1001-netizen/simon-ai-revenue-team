@@ -1,0 +1,275 @@
+{
+  "name": "SIMON AI 수익 창출팀 · 일일 다이제스트 → Slack #부자되기",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## 🐙 SIMON AI 수익 창출팀 — n8n 템플릿\n\n**① 일일 다이제스트 (매일 08:30 KST)**\n이 저장소 `main` 브랜치의 `assets/monetization_inventory.md` KPI 블록 + 최근 커밋 5건을 읽어 Slack `#부자되기`로 전송합니다.\n\n**② 실시간 알림** — Webhook `POST /webhook/simon-revenue-digest`\n\n설정 가이드: `automation/README.md`",
+        "height": 320,
+        "width": 460
+      },
+      "id": "b7f1a001-0000-4000-8000-000000000001",
+      "name": "Sticky Note — 사용법",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -1060,
+        -220
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 30 8 * * *"
+            }
+          ]
+        }
+      },
+      "id": "b7f1a001-0000-4000-8000-000000000002",
+      "name": "Schedule · 매일 08:30 KST",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        -560,
+        -40
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://raw.githubusercontent.com/leesunkeun1001-netizen/simon-ai-revenue-team/main/assets/monetization_inventory.md",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text",
+              "neverError": true
+            }
+          }
+        }
+      },
+      "id": "b7f1a001-0000-4000-8000-000000000003",
+      "name": "GitHub · 수익 현황 (inventory)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -300,
+        -40
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://api.github.com/repos/leesunkeun1001-netizen/simon-ai-revenue-team/commits?per_page=5&sha=main",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "User-Agent",
+              "value": "simon-ai-revenue-team-n8n"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "options": {
+          "response": {
+            "response": {
+              "neverError": true
+            }
+          }
+        }
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "REPLACE_WITH_GITHUB_PAT_CREDENTIAL_ID",
+          "name": "GitHub PAT (read-only)"
+        }
+      },
+      "id": "b7f1a001-0000-4000-8000-000000000004",
+      "name": "GitHub · 최근 커밋 5건",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -40,
+        -40
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// SIMON AI 수익 창출팀 — 일일 다이제스트 조립\n// 입력 1: 'GitHub · 수익 현황 (inventory)' → assets/monetization_inventory.md 원문(text)\n// 입력 2: 'GitHub · 최근 커밋 5건' → GitHub commits API 응답(배열)\n// 출력: { slackText, kpi } — Slack 노드의 text 에서 {{ $json.slackText }} 로 사용\n\nconst invItem = $('GitHub · 수익 현황 (inventory)').first().json;\nconst inv = String(invItem.data ?? invItem.body ?? '');\n\n// --- KPI 블록 파싱: <!-- SIMON-KPI:START --> ... <!-- SIMON-KPI:END> ---\nconst kpi = {};\nconst block = inv.match(/<!--\\s*SIMON-KPI:START\\s*-->([\\s\\S]*?)<!--\\s*SIMON-KPI:END\\s*-->/);\nif (block) {\n  for (const line of block[1].split('\\n')) {\n    const m = line.match(/^\\|\\s*([a-z0-9_]+)\\s*\\|\\s*([^|]+?)\\s*\\|\\s*$/);\n    if (m && m[1] !== 'key') kpi[m[1]] = m[2];\n  }\n}\n\nconst num = (v, d = 0) => {\n  const n = Number(String(v ?? '').replace(/[^0-9.\\-]/g, ''));\n  return Number.isFinite(n) && String(v ?? '').trim() !== '' ? n : d;\n};\nconst won = (n) => '₩' + Math.round(n).toLocaleString('ko-KR');\nconst usd = (n) => {\n  const r = Math.round(n * 100) / 100;\n  return 'US$' + (Number.isInteger(r) ? r.toLocaleString('en-US') : r.toFixed(2));\n};\n\n// --- 최근 커밋 ---\nlet commits = [];\ntry { commits = $('GitHub · 최근 커밋 5건').first().json; } catch (e) { commits = []; }\nlet commitLines = '_최근 커밋 정보를 불러오지 못했습니다._';\nif (Array.isArray(commits)) {\n  if (commits.length === 0) {\n    commitLines = '_최근 커밋 없음_';\n  } else {\n    commitLines = commits.slice(0, 5).map((c) => {\n      const sha = String(c.sha || '').slice(0, 7);\n      const msg = String((c.commit && c.commit.message) || '').split('\\n')[0].slice(0, 90);\n      const who = (c.commit && c.commit.author && c.commit.author.name) || '';\n      const when = (c.commit && c.commit.author && c.commit.author.date) || '';\n      const ts = when ? when.slice(0, 16).replace('T', ' ') + ' UTC' : '';\n      return `• \\`${sha}\\` ${msg}${who ? ' — ' + who : ''}${ts ? ' · ' + ts : ''}`;\n    }).join('\\n');\n  }\n} else if (commits && commits.message) {\n  commitLines = `_GitHub API 오류: ${commits.message}_`;\n}\n\nconst now = new Date().toLocaleString('ko-KR', { timeZone: 'Asia/Seoul', hour12: false });\nconst mark = (v) => (v === undefined || v === null || v === '' ? '-' : v);\n\nconst lines = [\n  '📊 *[SIMON AI 수익 창출팀] 일일 다이제스트*',\n  `_${now} KST · 자동 생성 (n8n)_`,\n  '',\n  '*■ 수익 현황 — 실제 입금 / 확정 대기 / 예상 구분*',\n  `• 실제 입금: *${won(num(kpi.actual_income_krw))}*`,\n  `• 확정 대기: *${usd(num(kpi.pending_confirmed_usd))}*`,\n  `• 예상·미확정: *${usd(num(kpi.expected_unconfirmed_usd))}*`,\n  '',\n  '*■ 자산 현황*',\n  `• 크몽 심사 제출(승인 전): *${mark(kpi.kmong_review)}건* · 자정 제출 예약(임시저장): *${mark(kpi.kmong_scheduled)}건*`,\n  `• Payhip 라이브 상품: *${mark(kpi.payhip_live)}종* · 영어 유입 쇼츠(7–16호): *${mark(kpi.youtube_shorts_en)}편*`,\n  `• 기준 시각: ${mark(kpi.last_updated_kst)} KST`,\n  '',\n  '*■ 최근 GitHub 커밋*',\n  commitLines,\n  '',\n  '전체 현황: https://github.com/leesunkeun1001-netizen/simon-ai-revenue-team/blob/main/assets/monetization_inventory.md',\n];\n\nreturn [{ json: { slackText: lines.join('\\n'), kpi } }];\n"
+      },
+      "id": "b7f1a001-0000-4000-8000-000000000005",
+      "name": "다이제스트 조립",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        -40
+      ]
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "simon-revenue-digest",
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "id": "b7f1a001-0000-4000-8000-000000000006",
+      "name": "Webhook · 실시간 알림",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "webhookId": "b7f1a001-0000-4000-8000-00000000ab01",
+      "position": [
+        -560,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// 실시간 알림 정리 — POST /webhook/simon-revenue-digest\n// 요청 JSON: { type: \"income|commit|alert\", status: \"actual|pending|expected\", amount: 5000, currency: \"KRW\", title: \"...\", note: \"...\", url: \"...\" }\n// status 를 반드시 구분한다: actual=실제 입금, pending=확정 대기, expected=예상·미확정\n\nconst item = $input.first().json || {};\nconst body = (item.body && typeof item.body === 'object') ? item.body : item;\n\nconst type = String(body.type || 'alert').toLowerCase();\nconst statusRaw = body.status ? String(body.status).toLowerCase() : '';\nconst amount = Number(body.amount || 0);\nconst currency = String(body.currency || 'KRW').toUpperCase();\n\nconst fmt = (n, cur) => cur === 'USD'\n  ? 'US$' + Number(n).toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: 2 })\n  : '₩' + Math.round(Number(n)).toLocaleString('ko-KR');\n\n// status 필수 구분: actual=실제 입금, pending=확정 대기, expected=예상·미확정 (income 이면 기본 actual)\nconst LABELS = { actual: '실제 입금', pending: '확정 대기 (조건 충족 시 지급)', expected: '예상·미확정' };\nconst label = statusRaw ? (LABELS[statusRaw] || statusRaw) : (type === 'income' ? LABELS.actual : '');\nconst icon = { income: '💰', commit: '🧩', alert: '🔔' }[type] || '📌';\n\nconst lines = [\n  `${icon} *[SIMON 수익 알림 · ${type.toUpperCase()}] ${body.title || '(제목 없음)'}*`,\n];\nif (label || amount) lines.push(`• 구분: *${label || '구분 미지정'}*${amount ? ' · ' + fmt(amount, currency) : ''}`);\nif (body.note) lines.push(`• 메모: ${body.note}`);\nif (body.url) lines.push(`• 링크: ${body.url}`);\nlines.push('', '_실제 입금과 확정 대기·예상은 반드시 구분해서 기록합니다. (assets/monetization_inventory.md)_');\n\nreturn [{ json: { slackText: lines.join('\\n') } }];\n"
+      },
+      "id": "b7f1a001-0000-4000-8000-000000000007",
+      "name": "알림 메시지 정리",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -300,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "content": "**Slack 자격증명 선택 필요**\n\n1. Slack 앱 생성 → Bot Token Scopes `chat:write` → Install to Workspace → `xoxb-…` 복사\n2. `#부자되기` 채널에 봇 초대: `/invite @봇이름`\n3. n8n → Credentials → Slack API(Access Token)에 붙여넣기 → 이 노드에서 선택\n\n채널 ID `C0CV4B48ULQ` = `#부자되기` (워크스페이스 `새 워크스페이스`)",
+        "height": 260,
+        "width": 400,
+        "color": 4
+      },
+      "id": "b7f1a001-0000-4000-8000-000000000008",
+      "name": "Sticky Note — Slack 설정",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        620,
+        -220
+      ]
+    },
+    {
+      "parameters": {
+        "authentication": "accessToken",
+        "resource": "message",
+        "operation": "post",
+        "select": "channel",
+        "channelId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "C0CV4B48ULQ"
+        },
+        "messageType": "text",
+        "text": "={{ $json.slackText }}",
+        "otherOptions": {
+          "mrkdwn": true,
+          "linkNames": false
+        }
+      },
+      "credentials": {
+        "slackApi": {
+          "id": "REPLACE_WITH_SLACK_CREDENTIAL_ID",
+          "name": "Slack · SIMON (Bot Token)"
+        }
+      },
+      "id": "b7f1a001-0000-4000-8000-000000000009",
+      "name": "Slack · #부자되기",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2.2,
+      "position": [
+        560,
+        120
+      ]
+    }
+  ],
+  "connections": {
+    "Schedule · 매일 08:30 KST": {
+      "main": [
+        [
+          {
+            "node": "GitHub · 수익 현황 (inventory)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "GitHub · 수익 현황 (inventory)": {
+      "main": [
+        [
+          {
+            "node": "GitHub · 최근 커밋 5건",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "GitHub · 최근 커밋 5건": {
+      "main": [
+        [
+          {
+            "node": "다이제스트 조립",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "다이제스트 조립": {
+      "main": [
+        [
+          {
+            "node": "Slack · #부자되기",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook · 실시간 알림": {
+      "main": [
+        [
+          {
+            "node": "알림 메시지 정리",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "알림 메시지 정리": {
+      "main": [
+        [
+          {
+            "node": "Slack · #부자되기",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Seoul"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  }
+}

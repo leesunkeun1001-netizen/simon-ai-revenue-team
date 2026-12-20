@@ -1,0 +1,189 @@
+# 수익화 자산 현황 (Monetization Inventory)
+
+> SIMON AI 수익 창출팀의 **단일 출처(Single Source of Truth)**. 새 상품·게시물·입금·심사 결과가 생기면 같은 커밋에서 이 파일을 갱신한다.
+> 기준 시각: **2026-12-20 20:00 KST** · 통화: KRW / USD
+
+## 0. 한눈에 (KPI)
+
+| 구분 | 금액 · 상태 |
+|---|---|
+| **실제 입금** | **₩0** — 2026-12-20 기준 판매·정산 입금 0건 |
+| **확정 대기** | **US$400** — Meshy Build in Public 10/10편 전원 승인 (지급 조건 이행 중) |
+| **예상·미확정** | 없음 (0) |
+
+> ⚠️ **실제 입금(₩0)과 확정 대기(US$400)를 절대 섞어 쓰지 않는다.** 크몽·Payhip·유튜브·스레드에서 실제 판매·지급은 아직 0건이다.
+
+<!-- SIMON-KPI:START -->
+| key | value |
+| --- | --- |
+| actual_income_krw | 0 |
+| pending_confirmed_usd | 400 |
+| expected_unconfirmed_usd | 0 |
+| kmong_review | 32 |
+| kmong_scheduled | 3 |
+| payhip_live | 16 |
+| youtube_shorts_en | 10 |
+| last_updated_kst | 2026-12-20 20:00 |
+<!-- SIMON-KPI:END -->
+
+*위 블록은 `automation/n8n_slack_revenue_digest_template.json` 이 읽는 기계 판독 영역이다. `| key | value |` 한 줄 형식을 유지한다.*
+
+---
+
+## 1. 크몽 전자책·계산기 — 35호
+
+- 계정: 크몽 셀러 `Simon1` · 누적 **35호 제작 완료** — **1–32호 심사 제출(전원 승인 전)** · **33–35호 임시저장(2026-12-21 00:05 / 00:10 / 00:15 제출 예약)**
+- 한도: 하루 등록 **5건** · 계정 전체 **100건** (2026-12-20 5/5 소진)
+- 심사: 영업일 7일 이내 — 1차 승인 예상 **12-22–24**
+- 가격: 6호 이후 계산기·가이드 **15,000원**(정가 22,000원) · 그림책 2권 10,000원 · 1호 13,000원 · 4호 12,000원 · 5호 15,000원
+- 구성: 가이드 PDF 24–27쪽 + 엑셀 계산기 12시트 + 이용안내.txt + 배포용 ZIP
+- 검증: `verify_xlsx.py` 전 셀 재계산 전수 PASS · `check.py` 전수 PASS (예: 33호 410/410 · 149/149, 34호 503/503 · 151/151, 35호 387/387 · 156/156)
+
+| 호 | 제목 | 가격 | 상품번호 | 상태 |
+|---:|---|---:|---|---|
+| 1 | AI로 1시간 만에 동네 가게 홍보물 뚝딱 만들기 | 13,000원 | `#917702` | 심사 제출 (승인 전) |
+| 2 | 그림책 《달을 삼킨 개구리》 | 10,000원 | `#917773` | 심사 제출 (승인 전) |
+| 3 | 그림책 《구름을 낚은 토끼》 | 10,000원 | `#917999` | 심사 제출 (승인 전) |
+| 4 | 연말정산 절세 플래너 2026 | 12,000원 | `#921722` | 심사 제출 (승인 전) |
+| 5 | DSR 막힌 공무원 저리자금 가이드 + 상환계산기 | 15,000원 | `#922052` | 심사 제출 (승인 전) |
+| 6 | AI 부업 3채널 수익화 실행 키트 2027 | 15,000원 | `#924113` | 심사 제출 (승인 전) |
+| 7 | 네이버 플레이스·배달앱 매출 최적화 키트 2027 | 15,000원 | `#924981` | 심사 제출 (승인 전) |
+| 8 | 퇴직 후 월 현금흐름 시뮬레이터 2027 | 15,000원 | `#925196` | 심사 제출 (승인 전) |
+| 9 | 해외주식 양도세 250만원 절세 계산기 2027 | 15,000원 | `#927370` | 심사 제출 (승인 전) |
+| 10 | 소상공인 정책자금 신청 키트 2027 | 15,000원 | `#927436` | 심사 제출 (승인 전) |
+| 11 | 2027 월배당 ETF 세후 현금흐름 계산기 | 15,000원 | `#927526` | 심사 제출 (승인 전) |
+| 12 | 2027 부동산 세금 계산기 (취득 보유 양도) | 15,000원 | `#927838` | 심사 제출 (승인 전) |
+| 13 | 프리랜서 3.3 정산 계산기 (경비율 건보료 부가세) | 15,000원 | `#928096` | 심사 제출 (승인 전) |
+| 14 | 2027 공무원연금 계산기 (연금액 퇴직수당 기여금) | 15,000원 | `#935516` | 심사 제출 (승인 전) |
+| 15 | 공무원 봉급 수당 실수령 계산기 (경찰 소방) | 15,000원 | `#936139` | 심사 제출 (승인 전) |
+| 16 | 농업인 자금 계산기 3종 (공익직불금 농지연금 농자금) | 15,000원 | `#939615` | 심사 제출 (승인 전) |
+| 17 | RSU 스톡옵션 세금 계산기 (베스팅 행사 매도) | 15,000원 | `#939837` | 심사 제출 (승인 전) |
+| 18 | 법인차 리스 vs 구매 세후원가 계산기 (운용리스 금융리스 할부) | 15,000원 | `#940249` | 심사 제출 (승인 전) |
+| 19 | 크리에이터 수입 세금 계산기 (애드센스 인세 경비율) | 15,000원 | `#940208` | 심사 제출 (승인 전) |
+| 20 | 외국인 근로자 퇴직정산 계산기 (출국만기보험) | 15,000원 | `#941767` | 심사 제출 (승인 전) |
+| 21 | 법인 가지급금 인정이자 계산기 (상여처분·지급이자) | 15,000원 | `#945253` | 심사 제출 (승인 전) |
+| 22 | 성실신고확인 계산기 (대상판정 세액공제 가산세) | 15,000원 | `#947237` | 심사 제출 (승인 전) |
+| 23 | 한중FTA 중국수입 관부가세 마진 계산기 2027 | 15,000원 | `#948110` | 심사 제출 (승인 전) |
+| 24 | 건물주 상가임대 부가세 간주임대료 계산기 2027 | 15,000원 | `#948528` | 심사 제출 (승인 전) |
+| 25 | 법인 접대비 기업업무추진비 한도 계산기 2027 | 15,000원 | `#949218` | 심사 제출 (승인 전) |
+| 26 | 공동사업자 동업 손익배분 세금 비교 계산기 2027 | 15,000원 | `#950580` | 심사 제출 (승인 전) |
+| 27 | 가상자산 양도소득세 계산기 2029 손실이월 3년 | 15,000원 | `#953202` | 심사 제출 (승인 전) |
+| 28 | 법인세 중간예납 계산기 2027 직전세액 vs 가결산 | 15,000원 | `#953470` | 심사 제출 (승인 전) |
+| 29 | 통합투자세액공제 계산기 2027 기본과 추가공제 | 15,000원 | `#953793` | 심사 제출 (승인 전) |
+| 30 | 가산세 계산기 2027 납부지연 월0.67 기한후신고 | 15,000원 | `#954830` | 심사 제출 (승인 전) |
+| 31 | 상속증여세 계산기 2027 10년합산 배우자공제 | 15,000원 | `#957443` | 심사 제출 (승인 전) |
+| 32 | 대주주 양도세 계산기 2027 국내주식 50억 | 15,000원 | `#957495` | 심사 제출 (승인 전) |
+| 33 | 업무용승용차 비용한도 계산기 2027 감가상각 이월 | 15,000원 | `#957705` | 임시저장 — 12-21 00:05 제출 예약 |
+| 34 | 부가세 공통매입세액 안분 계산기 2027 의제매입 | 15,000원 | `#958174` | 임시저장 — 12-21 00:10 제출 예약 |
+| 35 | 연구인력개발비 세액공제 계산기 2027 지방우대 이월 | 15,000원 | `#958612` | 임시저장 — 12-21 00:15 제출 예약 |
+
+**남은 확인**
+- 1–32호 승인 결과 (12-22–24 예상) → 승인되면 유튜브·스레드의 "크몽에서 검색" 문구를 실제 링크로 교체, 첫 판매 지원금(비즈머니 1만 원 + 루키 광고 1.5만 원, 승인 후 60일 내) 신청.
+- 2권 이상 상시 판매의 공무원 겸직허가 해당 여부 — 승인 전 결정 필요(보류 중).
+- 다음 번호: **36호**.
+
+---
+
+## 2. Payhip — Simon Lee Sound (라이브 16종 + 번들 + 무료팩 = 18종)
+
+- 스토어: <https://payhip.com/simonleesound> · 통화 USD · 플랜 무료(거래 수수료 5% + 결제수단 수수료) · PayPal 정산 연결됨
+- 카테고리: `Business & Money > Personal Finance` · 판매: **0건**
+- 8–16호 공통: US$7.99 · 파일 7개(XLSX + 인쇄팩 A4 + 인쇄팩 US Letter + 가이드 PDF + READ_ME.txt + LICENSE.txt + 백업 ZIP) · XLSX 전 셀 오류 0 → Google Sheets 변환 오류 0 · 체크아웃 $7.99 확인
+
+| 호 | 상품 | 가격 | 링크 |
+|---:|---|---:|---|
+| 1 | Persimmons for the Winter Birds (음원) | $2.99 | <https://payhip.com/b/WfBi6> |
+| 2 | Jeju Goddess Ballads (음원) | $4.99 | <https://payhip.com/b/a3WsQ> |
+| 3 | Korean Bedtime Stories (음원) | $5.99 | <https://payhip.com/b/BagW6> |
+| 4 | The Day the Sea Road Opens — 바닷길 열리는 날 (음원) | $3.99 | <https://payhip.com/b/sl30S> |
+| 5 | Korean Winter & Minhwa Art Pack (아트 팩 14점) | $5.99 | <https://payhip.com/b/ASL6c> |
+| 6 | 2027 Digital Planner — Korean Minimalist | $6.99 | <https://payhip.com/b/IhxeS> |
+| 7 | 2027 Net Worth, Dividend & FIRE Tracker | $6.99 | <https://payhip.com/b/HWK4B> |
+| 8 | 2027 US Freelancer, 1099 & Side Hustle Tax Tracker | $7.99 | <https://payhip.com/b/Zedy1> |
+| 9 | 2027 Real Estate Rental Property ROI & Cash Flow Calculator | $7.99 | <https://payhip.com/b/iQhf3> |
+| 10 | 2027 Home Renovation & Remodel Budget Tracker | $7.99 | <https://payhip.com/b/afL7Y> |
+| 11 | 2027 Small Business Invoice, Expense & Profit Dashboard | $7.99 | <https://payhip.com/b/47H5n> |
+| 12 | 2027 Debt Payoff, Snowball & Avalanche Planner | $7.99 | <https://payhip.com/b/zuyoB> |
+| 13 | 2027 Wedding Budget & Vendor Tracker | $7.99 | <https://payhip.com/b/vDcz8> |
+| 14 | 2027 Medical Bills, HSA & Insurance Claims Tracker | $7.99 | <https://payhip.com/b/UzKtm> |
+| 15 | 2027 Baby & Newborn Budget, Childcare, Maternity Leave & 529 Savings Tracker | $7.99 | <https://payhip.com/b/7H6MF> |
+| 16 | 2027 Pet Care, Vet Bills & Pet Insurance Tracker | $7.99 | <https://payhip.com/b/AhtpW> |
+
+| 구분 | 상품 | 가격 | 링크 |
+|---|---|---:|---|
+| 번들 | Complete Korean Sound, Story, Art & 2027 Planner Bundle — 음원 4 + 아트 팩 + 2027 플래너 **6종** (정가 $30.94) | $9.99 | <https://payhip.com/b/4hfSl> |
+| 무료팩 | Free Korean Folk & Winter Sample Pack (무료 샘플 · 설명에 플래너·번들 링크) | $0 | <https://payhip.com/b/bDuH4> |
+
+- 금융 스프레드시트 8–16호는 번들 **미포함**(단독 판매). 스토어 노출 순서: 1 번들 → 2 16호 → 3 15호 → 4 14호 → 13호 → 12호 → 11호 → 10호 → 9호 → 8호 → 7호 → 6호 → 5호 → 4호 → 3호 → 2호 → 1호 → 무료팩.
+- **남은 확인**: 판매 0건 · 다음 번호 **17호**.
+
+---
+
+## 3. 유튜브 — `@simonlee6146` (Simon Lee)
+
+- 채널: <https://www.youtube.com/@simonlee6146>
+- 2026-12-16 실측: 구독자 34명 · 영상 162편 · 신규 영상 조회 1–4회 → 병목은 콘텐츠 양이 아니라 **배급과 착지점**
+- 채널 소개·쇼츠 고정댓글·Payhip 무료팩 설명에 Payhip 링크 연결됨
+- 쇼츠 1–6호는 국문·지역 소재 일반 쇼츠, **7–16호는 Payhip 7–16호 유입용 영어 쇼츠** (1080×1920 · 30fps · 33–40초 · AI 사용 라벨 '예' · 맞춤 썸네일 · 설명란·고정댓글 링크)
+
+| 쇼츠 | 링크 | 연결 Payhip | 메모 |
+|---:|---|---|---|
+| 7 | <https://youtube.com/shorts/7zpViq1RhNI> | 7호 FIRE Tracker | 공개 |
+| 8 | <https://youtube.com/shorts/w3o1c9dquYk> | 8호 US 1099 Tax Tracker | 공개 |
+| 9 | <https://youtube.com/shorts/8X0e4gdZw7Y> | 9호 Rental ROI Calculator | 공개 |
+| 10 | <https://youtube.com/shorts/YF5vIXUuC1A> | 10호 Home Renovation Budget | 36.27초 |
+| 11 | <https://youtube.com/shorts/vPEylg0R69g> | 11호 Invoice Dashboard | 37.57초 · "10 open invoices, $26,300 unpaid — and one is 185 days late #shorts" |
+| 12 | <https://youtube.com/shorts/YE2ftD86tOM> | 12호 Debt Payoff Planner | 37.40초 · "8 debts, $43,480 — Snowball vs Avalanche saves $718.18 #shorts" |
+| 13 | <https://youtube.com/shorts/q_X0XFg7JcY> | 13호 Wedding Budget | 33.70초 · "A $48,000 wedding on one plan — Wedding Budget & Vendor Tracker #shorts" |
+| 14 | <https://youtube.com/shorts/oagahlQu0-Q> | 14호 Medical Bills & HSA | 38.40초 |
+| 15 | <https://youtube.com/shorts/6GDTiuOwOlo> | 15호 Baby & Newborn Budget | 33.60초 |
+| 16 | <https://youtube.com/shorts/EkuxLXYa0Sg> | 16호 Pet Care & Vet Insurance | 35.70초 · "$6,315 in vet bills, $2,668 back — Pet Care & Vet Insurance Tracker #shorts" |
+
+- 그 밖의 영어 쇼츠 1편: <https://youtube.com/shorts/n2F9LPJjusc> ("Your 2027 goals won't fail in January…", 플래너 유입) · 유튜브 커뮤니티 게시물 1편
+- **남은 확인**: 조회·유입 → Payhip 클릭·판매 전환 0건 · 다음 번호 **17호**.
+
+---
+
+## 4. 스레드 — `@leesunkeun1001` (Simon Lee)
+
+- 계정: <https://www.threads.com/@leesunkeun1001> · 2026-12-19 기준 팔로워 65명
+- 운영: 정보형 글 + **첫 댓글에 Payhip 링크**. 공개 프로필에서 휴대폰 번호·카톡 ID 제거 완료(2026-12-19). 외부 제휴 링크(쿠팡 파트너스 등)는 미사용 · 쿠팡 파트너스 미가입(공무원 복무 규정 사전 문의 권고, 답 대기)
+- 게시물 7편:
+
+| 글 | 링크 | 첫 댓글 Payhip |
+|---|---|---|
+| Payhip 플래너 소개 (4번 글) | <https://www.threads.com/@leesunkeun1001/post/DhGHl2IErMG> | 6호 `b/IhxeS` |
+| 「연말정산」 | <https://www.threads.com/@leesunkeun1001/post/DhIS-ALki6i> | 7호 `b/HWK4B` |
+| 「로열티프리음악」 | <https://www.threads.com/@leesunkeun1001/post/DhITvyRErcj> | 번들 `b/4hfSl` · 무료팩 `b/bDuH4` |
+| 「신용카드 할부·리볼빙·부채 상환」 | <https://www.threads.com/@leesunkeun1001/post/DhKPqi0Glsx> | 12호 `b/zuyoB` · 무료팩 `b/bDuH4` |
+| 「결혼 준비 예산」 | <https://www.threads.com/@leesunkeun1001/post/DhKQTqlmj4l> | 13호 `b/vDcz8` |
+| 「병원비·실손보험 청구」 | <https://www.threads.com/@leesunkeun1001/post/DhKqqe7GuHy> | 14호 `b/UzKtm` · 무료팩 `b/bDuH4` |
+| 「출산·육아 첫해 예산」 | <https://www.threads.com/@leesunkeun1001/post/DhKrTQ3mk8S> | 15호 `b/7H6MF` |
+
+- 소통: 재테크·AI·경제 인기 글에 좋아요·댓글로 참여 (12-19 좋아요 8·댓글 5 → 12-20 오후 좋아요 10·댓글 5 → 12-20 저녁 좋아요 11·댓글 6·답글 1)
+- **남은 확인**: 유입·판매 0건 · 공개 게시는 사람 승인 후.
+
+---
+
+## 5. 그 밖의 참여 채널 (수익 0 · 심사/대기)
+
+| 채널 | 상태 | 비고 |
+|---|---|---|
+| **Meshy — Build in Public** | **확정 대기 US$400** (10/10편 전원 승인) | 조회수 합 513 · 2027-01-31까지 10편 공개·무편집 유지 · 2027-03부터 PayPal 정산 · 2편이 2,000회 넘으면 편당 $40→$60 |
+| Meshy — Christmas 캠페인 | 심사 대기 (2026-12-29 09:00 KST 마감) | 「The Lantern Keeper」 `1158063` (New Game Plus) · 「Gingerbread House」 `1158065` (Christmas, 검토 중) · 「Gingerbread House Day」 `1158066` (승인) · 승인 시 100크레딧 + 조회수 최대 $400 |
+| **어도비 스톡** | 이미지 20장 최종 제출 → 10장 중 **8장 수락 · 2장 미수락** | 컨트리뷰터 `simon Lee` · W-8BEN 전자서명 제출(반영 미확인) · PayPal 정산 연결 · 수익 0 |
+| **미리캔버스 디자인허브** | 계정 개설 · 「모찌냥이 감정표현 이모티콘 10종」 SVG 제작 완료 | 원격 브라우저 파일 선택 불가 → 폰/PC 업로드 · 이메일 인증·정산 정보 등록 대기 · 수익 0 |
+| **YouCam Muse** | 「Persimmons for the Winter Birds」 60초 MV 게시(pending review)·공모전 제출 | 잔여 300크레딧 · 2차 출품은 75크레딧 부족으로 보류 |
+| **한국리서치 AI 커뮤니티** | 참여 신청 (선정 대기) | 선정 시 질문 링크가 메일로 옴 |
+| **미니앱** | 「모토딜」(중고 오토바이), 「Simon의 어드벤쳐 트립」(KR/EN) | 수익화 방식 미정 |
+| **쿠팡 파트너스** | 미가입 | 1호 「12월 한파 출근길 3종」 20.6초 완성 · 가입·링크 발급은 보류 |
+| **공모전·경품** | 영상·음원·글 출품 및 무로그인 경품 설문 다수 진행 중 | 별도 목록에서 관리 · 당첨·심사 결과 대기 |
+
+---
+
+## 6. 시각별 원칙 (이 파일을 읽는 에이전트에게)
+
+1. **입금과 대기를 섞지 말 것** — "실제 입금 ₩0" / "확정 대기 US$400" / "예상·미확정 0".
+2. **새 번호는 마지막 번호 + 1** — 크몽 36호, Payhip 17호, 쇼츠 17호.
+3. **상태가 바뀌면 이 파일과 KPI 블록을 같은 커밋에서 갱신** — 제출·승인·반려·판매·정산·게시.
+4. **주장에는 증빙** — 상품번호, 링크, 스크린샷 경로(작업 폴더의 `downloads/...`)를 함께 적는다.

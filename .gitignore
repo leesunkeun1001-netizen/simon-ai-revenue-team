@@ -1,0 +1,22 @@
+# 비밀·개인정보는 절대 커밋하지 않는다
+.env
+.env.*
+*.pem
+*.key
+secrets/
+credentials/
+
+# 대용량 산출물 (릴리스 자산·드라이브로)
+*.zip
+*.mp4
+*.mov
+*.psd
+*.ai
+node_modules/
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
+
+# Claude Code 개인 설정 (스킬 설치는 scripts/install_agent_skills.sh 사용)
+.claude/settings.local.json
