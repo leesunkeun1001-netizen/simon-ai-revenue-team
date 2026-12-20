@@ -1,7 +1,7 @@
 # 수익화 자산 현황 (Monetization Inventory)
 
 > SIMON AI 수익 창출팀의 **단일 출처(Single Source of Truth)**. 새 상품·게시물·입금·심사 결과가 생기면 같은 커밋에서 이 파일을 갱신한다.
-> 기준 시각: **2026-12-21 05:15 KST** · 통화: KRW / USD
+> 기준 시각: **2026-12-21 07:20 KST** · 통화: KRW / USD
 
 ## 0. 한눈에 (KPI)
 
@@ -23,7 +23,7 @@
 | kmong_scheduled | 0 |
 | payhip_live | 18 |
 | youtube_shorts_en | 13 |
-| last_updated_kst | 2026-12-21 05:15 |
+| last_updated_kst | 2026-12-21 07:20 |
 <!-- SIMON-KPI:END -->
 
 *위 블록은 `automation/n8n_slack_revenue_digest_template.json` 이 읽는 기계 판독 영역이다. `| key | value |` 한 줄 형식을 유지한다.*
@@ -165,7 +165,7 @@
 
 - 계정: <https://www.threads.com/@leesunkeun1001> · 2026-12-20 기준 팔로워 66명
 - 운영: 정보형 글 + **첫 댓글에 Payhip 링크**. 공개 프로필에서 휴대폰 번호·카톡 ID 제거 완료(2026-12-19). 외부 제휴 링크(쿠팡 파트너스 등)는 미사용 · 쿠팡 파트너스 미가입(공무원 복무 규정 사전 문의 권고, 답 대기)
-- 게시물 11편:
+- 게시물 13편:
 
 | 글 | 링크 | 첫 댓글 Payhip |
 |---|---|---|
@@ -180,8 +180,10 @@
 | 「에어비앤비·단기임대 호스트 수익·세금」 (12-20 21:59) | <https://www.threads.com/@leesunkeun1001/post/DhK9UE4Gk9n> | 17호 `b/rEPHb` · 무료팩 `b/bDuH4` |
 | 「'돈벌게 해줘' 대신 3줄공식」(영상, 12-21 00:2x경) | <https://www.threads.com/@leesunkeun1001/post/DhLHrBaMEZ3> | Payhip 링크 없음 (영상 단독) |
 | 「블랙홀에 빠지면 우주의 끝이 보인다?」(영상, 주제 `우주`, 12-21 01:25) | <https://www.threads.com/@leesunkeun1001/post/DhLU1SsgJYm> | 첫 댓글 <https://www.threads.com/@leesunkeun1001/post/DhLU9bnElkd> — YouTube Shorts · Instagram 릴스 링크 2개 (AI 고지 포함) |
+| 「장보기 단가·식비 절약」 (주제 `장보기팁`, 12-21 07:09) | <https://www.threads.com/@leesunkeun1001/post/DhL8NI8Ep6d> | 첫 댓글 <https://www.threads.com/@leesunkeun1001/post/DhL8QaBkkxv> — 18호 `b/6zXUD` · 무료팩 `b/bDuH4` |
+| 「반려동물 병원비·펫보험」 (주제 `강아지`, 12-21 07:15) | <https://www.threads.com/@leesunkeun1001/post/DhL8_-sEjRh> | 16호 `b/AhtpW` · 스토어 `simonleesound` |
 
-- 소통: 재테크·AI·경제 인기 글에 좋아요·댓글로 참여 (12-19 좋아요 8·댓글 5 → 12-20 오후 좋아요 10·댓글 5 → 12-20 저녁 좋아요 11·댓글 6·답글 1 → 12-20 밤 좋아요 10·댓글 5·답글 1) · 12-20 밤 증빙 `downloads/스레드_1220_클리핑전환_증빙/`
+- 소통: 재테크·AI·경제 인기 글에 좋아요·댓글로 참여 (12-19 좋아요 8·댓글 5 → 12-20 오후 좋아요 10·댓글 5 → 12-20 저녁 좋아요 11·댓글 6·답글 1 → 12-20 밤 좋아요 10·댓글 5·답글 1 → 12-21 오전 좋아요 13·댓글 6) · 12-20 밤 증빙 `downloads/스레드_1220_클리핑전환_증빙/` · 12-21 오전 증빙 `downloads/스레드_1221_오전_증빙/`
 - **남은 확인**: 유입·판매 0건 · 공개 게시는 사람 승인 후.
 
 ---
