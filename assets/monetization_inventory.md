@@ -21,9 +21,9 @@
 | expected_unconfirmed_usd | 0 |
 | kmong_review | 32 |
 | kmong_scheduled | 4 |
-| payhip_live | 16 |
-| youtube_shorts_en | 10 |
-| last_updated_kst | 2026-12-20 20:40 |
+| payhip_live | 17 |
+| youtube_shorts_en | 11 |
+| last_updated_kst | 2026-12-20 21:25 |
 <!-- SIMON-KPI:END -->
 
 *위 블록은 `automation/n8n_slack_revenue_digest_template.json` 이 읽는 기계 판독 영역이다. `| key | value |` 한 줄 형식을 유지한다.*
@@ -89,7 +89,7 @@
 
 - 스토어: <https://payhip.com/simonleesound> · 통화 USD · 플랜 무료(거래 수수료 5% + 결제수단 수수료) · PayPal 정산 연결됨
 - 카테고리: `Business & Money > Personal Finance` · 판매: **0건**
-- 8–16호 공통: US$7.99 · 파일 7개(XLSX + 인쇄팩 A4 + 인쇄팩 US Letter + 가이드 PDF + READ_ME.txt + LICENSE.txt + 백업 ZIP) · XLSX 전 셀 오류 0 → Google Sheets 변환 오류 0 · 체크아웃 $7.99 확인
+- 8–17호 공통: US$7.99 · 파일 7개(XLSX + 인쇄팩 A4 + 인쇄팩 US Letter + 가이드 PDF + READ_ME.txt + LICENSE.txt + 백업 ZIP) · XLSX 전 셀 오류 0 → Google Sheets 변환 오류 0 · 체크아웃 $7.99 확인
 
 | 호 | 상품 | 가격 | 링크 |
 |---:|---|---:|---|
@@ -109,14 +109,15 @@
 | 14 | 2027 Medical Bills, HSA & Insurance Claims Tracker | $7.99 | <https://payhip.com/b/UzKtm> |
 | 15 | 2027 Baby & Newborn Budget, Childcare, Maternity Leave & 529 Savings Tracker | $7.99 | <https://payhip.com/b/7H6MF> |
 | 16 | 2027 Pet Care, Vet Bills & Pet Insurance Tracker | $7.99 | <https://payhip.com/b/AhtpW> |
+| 17 | 2027 Airbnb & Short-Term Rental Host Profit, Tax & Expense Tracker | $7.99 | <https://payhip.com/b/rEPHb> |
 
 | 구분 | 상품 | 가격 | 링크 |
 |---|---|---:|---|
 | 번들 | Complete Korean Sound, Story, Art & 2027 Planner Bundle — 음원 4 + 아트 팩 + 2027 플래너 **6종** (정가 $30.94) | $9.99 | <https://payhip.com/b/4hfSl> |
 | 무료팩 | Free Korean Folk & Winter Sample Pack (무료 샘플 · 설명에 플래너·번들 링크) | $0 | <https://payhip.com/b/bDuH4> |
 
-- 금융 스프레드시트 8–16호는 번들 **미포함**(단독 판매). 스토어 노출 순서: 1 번들 → 2 16호 → 3 15호 → 4 14호 → 13호 → 12호 → 11호 → 10호 → 9호 → 8호 → 7호 → 6호 → 5호 → 4호 → 3호 → 2호 → 1호 → 무료팩.
-- **남은 확인**: 판매 0건 · 다음 번호 **17호**.
+- 금융 스프레드시트 8–17호는 번들 **미포함**(단독 판매). 스토어 노출 순서: 1 번들 → 2 17호(Airbnb STR, https://payhip.com/b/rEPHb) → 3 16호 → 4 15호 → 5 14호 → 13호 → 12호 → 11호 → 10호 → 9호 → 8호 → 7호 → 6호 → 5호 → 4호 → 3호 → 2호 → 1호 → 무료팩.
+- **남은 확인**: 판매 0건 · 다음 번호 **18호**.
 
 ---
 
@@ -125,7 +126,7 @@
 - 채널: <https://www.youtube.com/@simonlee6146>
 - 2026-12-16 실측: 구독자 34명 · 영상 162편 · 신규 영상 조회 1–4회 → 병목은 콘텐츠 양이 아니라 **배급과 착지점**
 - 채널 소개·쇼츠 고정댓글·Payhip 무료팩 설명에 Payhip 링크 연결됨
-- 쇼츠 1–6호는 국문·지역 소재 일반 쇼츠, **7–16호는 Payhip 7–16호 유입용 영어 쇼츠** (1080×1920 · 30fps · 33–40초 · AI 사용 라벨 '예' · 맞춤 썸네일 · 설명란·고정댓글 링크)
+- 쇼츠 1–6호는 국문·지역 소재 일반 쇼츠, **7–17호는 Payhip 7–17호 유입용 영어 쇼츠** (1080×1920 · 30fps · 33–40초 · AI 사용 라벨 '예' · 맞춤 썸네일 · 설명란·고정댓글 링크)
 
 | 쇼츠 | 링크 | 연결 Payhip | 메모 |
 |---:|---|---|---|
@@ -139,9 +140,10 @@
 | 14 | <https://youtube.com/shorts/oagahlQu0-Q> | 14호 Medical Bills & HSA | 38.40초 |
 | 15 | <https://youtube.com/shorts/6GDTiuOwOlo> | 15호 Baby & Newborn Budget | 33.60초 |
 | 16 | <https://youtube.com/shorts/EkuxLXYa0Sg> | 16호 Pet Care & Vet Insurance | 35.70초 · "$6,315 in vet bills, $2,668 back — Pet Care & Vet Insurance Tracker #shorts" |
+| 17 | <https://youtube.com/shorts/RwCfdK_5tUA> | 17호 Airbnb STR Host Tracker | 33.50초 · "$118,373 in bookings, −$15,443 on Schedule E — Airbnb Host Tracker #shorts" · 설명란 2,989자(링크 6줄은 고정댓글에) |
 
 - 그 밖의 영어 쇼츠 1편: <https://youtube.com/shorts/n2F9LPJjusc> ("Your 2027 goals won't fail in January…", 플래너 유입) · 유튜브 커뮤니티 게시물 1편
-- **남은 확인**: 조회·유입 → Payhip 클릭·판매 전환 0건 · 다음 번호 **17호**.
+- **남은 확인**: 조회·유입 → Payhip 클릭·판매 전환 0건 · 다음 번호 **18호**.
 
 ---
 
@@ -185,6 +187,6 @@
 ## 6. 시각별 원칙 (이 파일을 읽는 에이전트에게)
 
 1. **입금과 대기를 섞지 말 것** — "실제 입금 ₩0" / "확정 대기 US$400" / "예상·미확정 0".
-2. **새 번호는 마지막 번호 + 1** — 크몽 37호, Payhip 17호, 쇼츠 17호.
+2. **새 번호는 마지막 번호 + 1** — 크몽 37호, Payhip 18호, 쇼츠 18호.
 3. **상태가 바뀌면 이 파일과 KPI 블록을 같은 커밋에서 갱신** — 제출·승인·반려·판매·정산·게시.
 4. **주장에는 증빙** — 상품번호, 링크, 스크린샷 경로(작업 폴더의 `downloads/...`)를 함께 적는다.
