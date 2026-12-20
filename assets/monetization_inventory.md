@@ -1,7 +1,7 @@
 # 수익화 자산 현황 (Monetization Inventory)
 
 > SIMON AI 수익 창출팀의 **단일 출처(Single Source of Truth)**. 새 상품·게시물·입금·심사 결과가 생기면 같은 커밋에서 이 파일을 갱신한다.
-> 기준 시각: **2026-12-20 20:40 KST** · 통화: KRW / USD
+> 기준 시각: **2026-12-20 22:10 KST** · 통화: KRW / USD
 
 ## 0. 한눈에 (KPI)
 
@@ -22,8 +22,8 @@
 | kmong_review | 32 |
 | kmong_scheduled | 4 |
 | payhip_live | 17 |
-| youtube_shorts_en | 11 |
-| last_updated_kst | 2026-12-20 21:25 |
+| youtube_shorts_en | 12 |
+| last_updated_kst | 2026-12-20 22:10 |
 <!-- SIMON-KPI:END -->
 
 *위 블록은 `automation/n8n_slack_revenue_digest_template.json` 이 읽는 기계 판독 영역이다. `| key | value |` 한 줄 형식을 유지한다.*
@@ -126,7 +126,7 @@
 - 채널: <https://www.youtube.com/@simonlee6146>
 - 2026-12-16 실측: 구독자 34명 · 영상 162편 · 신규 영상 조회 1–4회 → 병목은 콘텐츠 양이 아니라 **배급과 착지점**
 - 채널 소개·쇼츠 고정댓글·Payhip 무료팩 설명에 Payhip 링크 연결됨
-- 쇼츠 1–6호는 국문·지역 소재 일반 쇼츠, **7–17호는 Payhip 7–17호 유입용 영어 쇼츠** (1080×1920 · 30fps · 33–40초 · AI 사용 라벨 '예' · 맞춤 썸네일 · 설명란·고정댓글 링크)
+- 쇼츠 1–6호는 국문·지역 소재 일반 쇼츠, **7–17호는 Payhip 7–17호 유입용 영어 쇼츠**, **18호는 클리핑 스타일(3초 후킹·빠른 컷·큰 자막·프로필 CTA) 29.80초** (1080×1920 · 30fps · AI 사용 라벨 '예' · 맞춤 썸네일 · 설명란·고정댓글 링크)
 
 | 쇼츠 | 링크 | 연결 Payhip | 메모 |
 |---:|---|---|---|
@@ -141,17 +141,19 @@
 | 15 | <https://youtube.com/shorts/6GDTiuOwOlo> | 15호 Baby & Newborn Budget | 33.60초 |
 | 16 | <https://youtube.com/shorts/EkuxLXYa0Sg> | 16호 Pet Care & Vet Insurance | 35.70초 · "$6,315 in vet bills, $2,668 back — Pet Care & Vet Insurance Tracker #shorts" |
 | 17 | <https://youtube.com/shorts/RwCfdK_5tUA> | 17호 Airbnb STR Host Tracker | 33.50초 · "$118,373 in bookings, −$15,443 on Schedule E — Airbnb Host Tracker #shorts" · 설명란 2,989자(링크 6줄은 고정댓글에) |
+| 18 | <https://youtube.com/shorts/Ug9cZaoGLso> | 12호 Debt Payoff Planner (클리핑 재유입) | **29.80초** · 클리핑 3초 후킹 "WHICH DEBT GOES FIRST?" (스노우볼 $840 vs 어벌랜치 26.99%) · 설명란 1,272자(링크 4개·AI 고지·면책) · 고정댓글 902자(링크 4개·AI 고지·면책) · 2026-12-20 21:51 KST 공개 · 증빙 `downloads/쇼츠_1220_Payhip18_클리핑_증빙/` |
 
 - 그 밖의 영어 쇼츠 1편: <https://youtube.com/shorts/n2F9LPJjusc> ("Your 2027 goals won't fail in January…", 플래너 유입) · 유튜브 커뮤니티 게시물 1편
-- **남은 확인**: 조회·유입 → Payhip 클릭·판매 전환 0건 · 다음 번호 **18호**.
+- **채널 프로필 링크 정비(2026-12-20 21:35)**: 첫 링크 **Debt Planner — $7.99** → https://payhip.com/b/zuyoB · 2번 2027 Trackers — Store → payhip.com/simonleesound · 3번 인스타그램 · 4번 여행·남원 블로그 (증빙 `downloads/유튜브_채널_프로필_링크_2026-12-20/`)
+- **남은 확인**: 조회·유입 → Payhip 클릭·판매 전환 0건 · 다음 번호 **19호**.
 
 ---
 
 ## 4. 스레드 — `@leesunkeun1001` (Simon Lee)
 
-- 계정: <https://www.threads.com/@leesunkeun1001> · 2026-12-19 기준 팔로워 65명
+- 계정: <https://www.threads.com/@leesunkeun1001> · 2026-12-20 기준 팔로워 66명
 - 운영: 정보형 글 + **첫 댓글에 Payhip 링크**. 공개 프로필에서 휴대폰 번호·카톡 ID 제거 완료(2026-12-19). 외부 제휴 링크(쿠팡 파트너스 등)는 미사용 · 쿠팡 파트너스 미가입(공무원 복무 규정 사전 문의 권고, 답 대기)
-- 게시물 7편:
+- 게시물 9편:
 
 | 글 | 링크 | 첫 댓글 Payhip |
 |---|---|---|
@@ -162,8 +164,10 @@
 | 「결혼 준비 예산」 | <https://www.threads.com/@leesunkeun1001/post/DhKQTqlmj4l> | 13호 `b/vDcz8` |
 | 「병원비·실손보험 청구」 | <https://www.threads.com/@leesunkeun1001/post/DhKqqe7GuHy> | 14호 `b/UzKtm` · 무료팩 `b/bDuH4` |
 | 「출산·육아 첫해 예산」 | <https://www.threads.com/@leesunkeun1001/post/DhKrTQ3mk8S> | 15호 `b/7H6MF` |
+| 「카드 두 장, 부채 상환 순서」 (12-20 21:56) | <https://www.threads.com/@leesunkeun1001/post/DhK9EdTmoyo> | 12호 `b/zuyoB` (링크 1개) |
+| 「에어비앤비·단기임대 호스트 수익·세금」 (12-20 21:59) | <https://www.threads.com/@leesunkeun1001/post/DhK9UE4Gk9n> | 17호 `b/rEPHb` · 무료팩 `b/bDuH4` |
 
-- 소통: 재테크·AI·경제 인기 글에 좋아요·댓글로 참여 (12-19 좋아요 8·댓글 5 → 12-20 오후 좋아요 10·댓글 5 → 12-20 저녁 좋아요 11·댓글 6·답글 1)
+- 소통: 재테크·AI·경제 인기 글에 좋아요·댓글로 참여 (12-19 좋아요 8·댓글 5 → 12-20 오후 좋아요 10·댓글 5 → 12-20 저녁 좋아요 11·댓글 6·답글 1 → 12-20 밤 좋아요 10·댓글 5·답글 1) · 12-20 밤 증빙 `downloads/스레드_1220_클리핑전환_증빙/`
 - **남은 확인**: 유입·판매 0건 · 공개 게시는 사람 승인 후.
 
 ---
