@@ -1,7 +1,7 @@
 # 수익화 자산 현황 (Monetization Inventory)
 
 > SIMON AI 수익 창출팀의 **단일 출처(Single Source of Truth)**. 새 상품·게시물·입금·심사 결과가 생기면 같은 커밋에서 이 파일을 갱신한다.
-> 기준 시각: **2026-12-21 13:47 KST** · 통화: KRW / USD
+> 기준 시각: **2026-12-21 18:40 KST** · 통화: KRW / USD
 
 ## 0. 한눈에 (KPI)
 
@@ -21,9 +21,9 @@
 | expected_unconfirmed_usd | 0 |
 | kmong_review | 37 |
 | kmong_scheduled | 2 |
-| payhip_live | 19 |
-| youtube_shorts_en | 14 |
-| last_updated_kst | 2026-12-21 13:47 |
+| payhip_live | 20 |
+| youtube_shorts_en | 15 |
+| last_updated_kst | 2026-12-21 18:40 |
 <!-- SIMON-KPI:END -->
 
 *위 블록은 `automation/n8n_slack_revenue_digest_template.json` 이 읽는 기계 판독 영역이다. `| key | value |` 한 줄 형식을 유지한다.*
@@ -88,11 +88,11 @@
 
 ---
 
-## 2. Payhip — Simon Lee Sound (라이브 19종 + 번들 + 무료팩 = 21종)
+## 2. Payhip — Simon Lee Sound (라이브 20종 + 번들 + 무료팩 = 22종)
 
 - 스토어: <https://payhip.com/simonleesound> · 통화 USD · 플랜 무료(거래 수수료 5% + 결제수단 수수료) · PayPal 정산 연결됨
 - 카테고리: `Business & Money > Personal Finance` · 판매: **0건**
-- 8–19호 공통: US$7.99 · 파일 7개(XLSX + 인쇄팩 A4 + 인쇄팩 US Letter + 가이드 PDF + READ_ME.txt + LICENSE.txt + 백업 ZIP) · XLSX 전 셀 오류 0 → Google Sheets 변환 오류 0 · 체크아웃 $7.99 확인
+- 8–20호 공통: US$7.99 · 파일 7개(XLSX + 인쇄팩 A4 + 인쇄팩 US Letter + 가이드 PDF + READ_ME.txt + LICENSE.txt + 백업 ZIP) · XLSX 전 셀 오류 0 → Google Sheets 변환 오류 0 · 체크아웃 $7.99 확인
 
 | 호 | 상품 | 가격 | 링크 |
 |---:|---|---:|---|
@@ -115,14 +115,15 @@
 | 17 | 2027 Airbnb & Short-Term Rental Host Profit, Tax & Expense Tracker | $7.99 | <https://payhip.com/b/rEPHb> |
 | 18 | 2027 Grocery Price Book & Meal Cost Planner — 15탭·450 영수증 줄·60품목·24 팩 비교·24 레시피·8 인쇄쪽 (2026-12-21 04:50 KST 라이브, 216자) | $7.99 | <https://payhip.com/b/6zXUD> |
 | 19 | 2027 Car Ownership Cost & Auto Loan Tracker — 15탭·60개월 상환표·60회 주유·16 정비 스케줄·감가·에퀴티·$0.6824/마일·8 인쇄쪽 (2026-12-21 07:45 KST 라이브, 227자) | $7.99 | <https://payhip.com/b/7PgXI> |
+| 20 | 2027 Job Search, Interview & Offer Comparison Tracker — 16탭·지원 60·인터뷰 40·팔로업 40·오퍼 4개 나란히 비교·통근 후 실수령·실효 시급·Raise Reality Check $3,000→$600·가중 적합도·8 인쇄쪽 (2026-12-21 14:02 KST 라이브, 카테고리 Business & Money > Networking, Careers & Jobs) | $7.99 | <https://payhip.com/b/WoOxP> |
 
 | 구분 | 상품 | 가격 | 링크 |
 |---|---|---:|---|
 | 번들 | Complete Korean Sound, Story, Art & 2027 Planner Bundle — 음원 4 + 아트 팩 + 2027 플래너 **6종** (정가 $30.94) | $9.99 | <https://payhip.com/b/4hfSl> |
 | 무료팩 | Free Korean Folk & Winter Sample Pack (무료 샘플 · 설명에 플래너·번들 링크) | $0 | <https://payhip.com/b/bDuH4> |
 
-- 금융 스프레드시트 8–19호는 번들 **미포함**(단독 판매). 스토어 노출 순서(12-21 08:05 기준 21종): 1 번들 → 2 19호(Car Ownership Cost, https://payhip.com/b/7PgXI) → 3 18호(Grocery Price Book, https://payhip.com/b/6zXUD) → 4 17호(Airbnb STR, https://payhip.com/b/rEPHb) → 5 16호 → 6 15호 → 7 14호 → 8 13호 → 9 12호 → 10 11호 → 11 10호 → 12 9호 → 13 8호 → 14 7호(FIRE) → 15 6호(Digital Planner) → 16 5호(Winter Art) → 17 3호(Bedtime) → 18 2호(Jeju) → 19 4호(Sea Road) → 20 1호(Persimmons) → 21 무료팩.
-- **남은 확인**: 판매 0건 · 다음 번호 **20호**.
+- 금융 스프레드시트 8–20호는 번들 **미포함**(단독 판매). 스토어 노출 순서(12-21 14:02 기준 22종): 1 번들 → 2 20호(Job Search & Offer Comparison, https://payhip.com/b/WoOxP) → 3 19호(Car Ownership Cost, https://payhip.com/b/7PgXI) → 4 18호(Grocery Price Book, https://payhip.com/b/6zXUD) → 5 17호(Airbnb STR, https://payhip.com/b/rEPHb) → 6 16호 → 7 15호 → 8 14호 → 9 13호 → 10 12호 → 11 11호 → 12 10호 → 13 9호 → 14 8호 → 15 7호(FIRE) → 16 6호(Digital Planner) → 17 5호(Winter Art) → 18 3호(Bedtime) → 19 2호(Jeju) → 20 4호(Sea Road) → 21 1호(Persimmons) → 22 무료팩.
+- **남은 확인**: 판매 0건 · 다음 번호 **21호**.
 
 ---
 
@@ -131,7 +132,7 @@
 - 채널: <https://www.youtube.com/@simonlee6146>
 - 2026-12-16 실측: 구독자 34명 · 영상 162편 · 신규 영상 조회 1–4회 → 병목은 콘텐츠 양이 아니라 **배급과 착지점**
 - 채널 소개·쇼츠 고정댓글·Payhip 무료팩 설명에 Payhip 링크 연결됨
-- 쇼츠 1–6호는 국문·지역 소재 일반 쇼츠, **7–17호·19–20호는 Payhip 7–19호 유입용 영어 쇼츠**, **18호는 클리핑 스타일(3초 후킹·빠른 컷·큰 자막·프로필 CTA) 29.80초** (1080×1920 · 30fps · AI 사용 라벨 '예' · 맞춤 썸네일 · 설명란·고정댓글 링크)
+- 쇼츠 1–6호는 국문·지역 소재 일반 쇼츠, **7–17호·19–21호는 Payhip 7–20호 유입용 영어 쇼츠**, **18호는 클리핑 스타일(3초 후킹·빠른 컷·큰 자막·프로필 CTA) 29.80초** (1080×1920 · 30fps · AI 사용 라벨 '예' · 맞춤 썸네일 · 설명란·고정댓글 링크)
 
 | 쇼츠 | 링크 | 연결 Payhip | 메모 |
 |---:|---|---|---|
@@ -149,6 +150,7 @@
 | 18 | <https://youtube.com/shorts/Ug9cZaoGLso> | 12호 Debt Payoff Planner (클리핑 재유입) | **29.80초** · 클리핑 3초 후킹 "WHICH DEBT GOES FIRST?" (스노우볼 $840 vs 어벌랜치 26.99%) · 설명란 1,272자(링크 4개·AI 고지·면책) · 고정댓글 902자(링크 4개·AI 고지·면책) · 2026-12-20 21:51 KST 공개 · 증빙 `downloads/쇼츠_1220_Payhip18_클리핑_증빙/` |
 | 19 | <https://youtube.com/shorts/UR-ADvMZeb0> | 18호 Grocery Price Book & Meal Cost Planner | **39.20초** · "$5,374 in groceries, $476 under budget — Grocery Price Book 2027 #shorts" (72자) · 14컷 · Achird 내레이션 + AI BGM · −14.4 LUFS · 설명란 **2,895자 전부**(링크 6줄 각 줄 분리) · 고정댓글 1,015자(18호 6zXUD·17호 rEPHb·16호 AhtpW·번들 4hfSl·무료 bDuH4·스토어, `@simonlee6146님이 고정함`) · AI 사용 라벨 확인 · 2026-12-21 05:08 KST 공개 · 증빙 `downloads/쇼츠_1221_Payhip18유입_증빙/` |
 | 20 | <https://youtube.com/shorts/NduAQ9Daook> | 19호 Car Ownership Cost & Auto Loan Tracker | **35.23초** · "$0.68 a mile: what a RAV4 Hybrid really costs — Car Ownership Tracker 2027 #shorts" (82자) · 12컷 · Achird 내레이션(33.71초) + AI BGM · −16.3 LUFS · 설명란 **3,373자 전부**(링크 6줄 각 줄 분리: 19호 7PgXI·18호 6zXUD·17호 rEPHb·번들 4hfSl·무료 bDuH4·스토어) · 고정댓글 1,240자(`@simonlee6146님이 고정함`) · AI 사용 라벨 확인 · 2026-12-21 08:10 KST 공개 · 증빙 `downloads/쇼츠_1221_Payhip19유입_증빙/` |
+| 21 | <https://youtube.com/shorts/_sRNbR_9mkI> | 20호 Job Search, Interview & Offer Comparison Tracker | **43.2초** · "How Much of Your Raise Goes to Commuting? $3,000 → $600 — Job Search Tracker 2027 #shorts" · 13컷(3초 후킹 "$600 / Is that raise real? Count the commute.") · Achird 내레이션 + AI BGM + 자막 · 1080×1920 30fps · 설명란 **4,052자**(링크 6줄 각 줄 분리: 20호 WoOxP·19호 7PgXI·18호 6zXUD·번들 4hfSl·무료 bDuH4·스토어) · 태그 14개(289/500) · 고정댓글 1,243자(`@simonlee6146님이 고정함`) · AI 사용 라벨 '예' · 2026-12-21 18:34 KST 초안 → 공개 게시(Studio 목록 공개·조회 1·댓글 1 확인) · 증빙 `payhip_store/evidence/yt-shorts21-{published,studio-public,pinned-comment,watch}-2026-12-21.png` · 제작 `work_shorts_job_2027/` |
 
 - 그 밖의 영어 쇼츠 1편: <https://youtube.com/shorts/n2F9LPJjusc> ("Your 2027 goals won't fail in January…", 플래너 유입) · 유튜브 커뮤니티 게시물 1편
 
@@ -161,7 +163,14 @@
 
 - **블랙홀 우주 쇼츠 확산 결과(2026-12-21 01:25~01:29)**: Threads 게시 · Facebook 릴스 게시 완료. **틱톡은 로그인 필요** — 원격 브라우저 `www.tiktok.com/upload`가 로그인 화면으로 이동, vault에 `tiktok.com` 로그인 없음 → 폰 업로드용 복붙 패키지 `downloads/쇼츠_1221_우주물리/틱톡_캡션_복붙용.txt`. **네이버 블로그는 원격 로그인 차단** → 복붙 패키지 `downloads/쇼츠_1221_우주물리/네이버블로그_복붙용.txt`. 증빙 `downloads/쇼츠_1221_우주물리/증빙/`(threads_1221_* · fb_1221_* · tiktok_1221_*)
 - **채널 프로필 링크 정비(2026-12-20 21:35)**: 첫 링크 **Debt Planner — $7.99** → https://payhip.com/b/zuyoB · 2번 2027 Trackers — Store → payhip.com/simonleesound · 3번 인스타그램 · 4번 여행·남원 블로그 (증빙 `downloads/유튜브_채널_프로필_링크_2026-12-20/`)
-- **남은 확인**: 조회·유입 → Payhip 클릭·판매 전환 0건 · 다음 번호 **21호**.
+- **남은 확인**: 조회·유입 → Payhip 클릭·판매 전환 0건 · 다음 번호 **22호**.
+
+### 3-2. 영어 쇼츠 21호 Instagram 릴스 동시 공개 (2026-12-21 18:38 KST)
+
+- **Instagram `@leesunkeun1001` 릴스**: <https://www.instagram.com/reel/DhNLE7vRJ_X/> (게시물 ID `DhNLE7vRJ_X`) — 쇼츠 21호와 같은 영상 `work_shorts_job_2027/out/final.mp4` (1080×1920, 43.2초)
+- 9:16 원본 그대로 · 커스텀 커버 `work_shorts_job_2027/out/thumbnail_1080x1920.png` · 캡션 1,324/2,200자(`work_shorts_job_2027/instagram_caption.txt`, 링크 6개·해시태그 12개) · **AI 콘텐츠 레이블 ON** → 릴스 페이지 「AI 콘텐츠」 배지·「오리지널 오디오」 표시 확인
+- 증빙: `payhip_store/evidence/ig-shorts21-compose-ai-label-2026-12-21.png` · `ig-shorts21-shared-2026-12-21.png` · `ig-shorts21-reel-page-2026-12-21.png`
+- 참고: 앞선 국문 릴스 2편(3-1)과 달리 Payhip 영어 쇼츠 계열을 Instagram에도 확산한 첫 사례.
 
 ---
 
@@ -213,6 +222,6 @@
 ## 6. 시각별 원칙 (이 파일을 읽는 에이전트에게)
 
 1. **입금과 대기를 섞지 말 것** — "실제 입금 ₩0" / "확정 대기 US$400" / "예상·미확정 0".
-2. **새 번호는 마지막 번호 + 1** — 크몽 39호, Payhip 19호, 쇼츠 20호.
+2. **새 번호는 마지막 번호 + 1** — 크몽 39호, Payhip 20호, 쇼츠 21호.
 3. **상태가 바뀌면 이 파일과 KPI 블록을 같은 커밋에서 갱신** — 제출·승인·반려·판매·정산·게시.
 4. **주장에는 증빙** — 상품번호, 링크, 스크린샷 경로(작업 폴더의 `downloads/...`)를 함께 적는다.
