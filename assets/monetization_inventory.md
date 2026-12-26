@@ -21,9 +21,9 @@
 | expected_unconfirmed_usd | 0 |
 | kmong_review | 45 |
 | kmong_scheduled | 0 |
-| payhip_live | 23 |
-| youtube_shorts_en | 18 |
-| last_updated_kst | 2026-12-26 16:52 |
+| payhip_live | 24 |
+| youtube_shorts_en | 19 |
+| last_updated_kst | 2026-12-26 17:56 |
 <!-- SIMON-KPI:END -->
 
 *위 블록은 `automation/n8n_slack_revenue_digest_template.json` 이 읽는 기계 판독 영역이다. `| key | value |` 한 줄 형식을 유지한다.*
@@ -94,14 +94,15 @@
 
 ---
 
-## 2. Payhip — Simon Lee Sound (라이브 23종 + 번들 + 무료팩 = 25종)
+## 2. Payhip — Simon Lee Sound (라이브 24종 + 번들 + 무료팩 = 26종)
 
 - 스토어: <https://payhip.com/simonleesound> · 통화 USD · 플랜 무료(거래 수수료 5% + 결제수단 수수료) · PayPal 정산 연결됨
 - 카테고리: `Business & Money > Personal Finance` · 판매: **0건**
-- 8–23호 공통: US$7.99 · 파일 7개(XLSX + 인쇄팩 A4 + 인쇄팩 US Letter + 가이드 PDF + READ_ME.txt + LICENSE.txt + 백업 ZIP) · XLSX 전 셀 오류 0 → Google Sheets 변환 오류 0 · 체크아웃 $7.99 확인
+- 8–24호 공통: US$7.99 · 파일 7개(XLSX + 인쇄팩 A4 + 인쇄팩 US Letter + 가이드 PDF + READ_ME.txt + LICENSE.txt + 백업 ZIP) · XLSX 전 셀 오류 0 → Google Sheets 변환 오류 0 · 체크아웃 $7.99 확인
 
 | 호 | 상품 | 가격 | 링크 |
 |---:|---|---:|---|
+| 24 | 2027 Freelance Client & Project CRM — 18탭·고객 40·리드 24(오픈 20 $102,700·가중 $25,505)·프로젝트 22(계약 $139,900·청구 $106,650·직접이익 $101,813)·시간 853h(청구 754h 88.4%·WIP $9,340)·**시급 계산기 목표 $140.24/h vs 현재 $95**·견적 $8,638.78·오퍼 A $75(53.5% walk away)·인보이스 40 $106,650→$98,300(92.2%)·미수 $8,350(연체 $4,100)·리테이너 15개월 $32,400 104.1%·초과 26h $3,020 미청구·지출 145건 $14,362.06 공제→순이익 $83,937.94→세금 $19,906.28(23.7%)·safe harbor $2,712.50/분기·납부 $8,100→Q3 −$37.50·28% 적립 $23,502.62 중 $15,402.62 미적립·목표 $128,000 83.3%·전망 $142,580(111.4%)·8 인쇄쪽·14쪽 가이드·Excel 9,079셀 오류 0·2,604/2,604·Sheets 8,100셀 오류 0·440/440 (2026-12-26 17:45 KST 라이브, 192자, 노출 2번째, 카테고리 Business & Money > Personal Finance) | $7.99 | <https://payhip.com/b/6vuWl> |
 | 1 | Persimmons for the Winter Birds (음원) | $2.99 | <https://payhip.com/b/WfBi6> |
 | 2 | Jeju Goddess Ballads (음원) | $4.99 | <https://payhip.com/b/a3WsQ> |
 | 3 | Korean Bedtime Stories (음원) | $5.99 | <https://payhip.com/b/BagW6> |
@@ -131,8 +132,8 @@
 | 번들 | Complete Korean Sound, Story, Art & 2027 Planner Bundle — 음원 4 + 아트 팩 + 2027 플래너 **6종** (정가 $30.94) | $9.99 | <https://payhip.com/b/4hfSl> |
 | 무료팩 | Free Korean Folk & Winter Sample Pack (무료 샘플 · 설명에 플래너·번들 링크) | $0 | <https://payhip.com/b/bDuH4> |
 
-- 금융 스프레드시트 8–23호는 번들 **미포함**(단독 판매). 스토어 노출 순서(12-26 01:05 기준 25종): 1 번들 → 2 23호(Creator Income & Brand Deal, https://payhip.com/b/gH8vc) → 3 22호(Quarterly Tax & Deduction, https://payhip.com/b/E24Y3) → 4 21호(Family Caregiver & Elder Care, https://payhip.com/b/89lsL) → 5 20호(Job Search & Offer Comparison, https://payhip.com/b/WoOxP) → 6 19호(Car Ownership Cost, https://payhip.com/b/7PgXI) → 7 18호(Grocery Price Book, https://payhip.com/b/6zXUD) → 8 17호(Airbnb STR, https://payhip.com/b/rEPHb) → 9 16호 → 10 15호 → 11 14호 → 12 13호 → 13 12호 → 14 11호 → 15 10호 → 16 9호 → 17 8호 → 18 7호(FIRE) → 19 6호(Digital Planner) → 20 5호(Winter Art) → 21 3호(Bedtime) → 22 2호(Jeju) → 23 4호(Sea Road) → 24 1호(Persimmons) → 25 무료팩.
-- **남은 확인**: 판매 0건 · 다음 번호 **24호**.
+- 금융 스프레드시트 8–24호는 번들 **미포함**(단독 판매). 스토어 노출 순서(12-26 17:45 기준 26종): 1 번들 → 2 **24호**(Freelance Client & Project CRM, https://payhip.com/b/6vuWl) → 3 23호(Creator Income & Brand Deal, https://payhip.com/b/gH8vc) → 4 22호(Quarterly Tax & Deduction, https://payhip.com/b/E24Y3) → 5 21호(Family Caregiver & Elder Care, https://payhip.com/b/89lsL) → 6 20호(Job Search & Offer Comparison, https://payhip.com/b/WoOxP) → … (23호는 3번째로 내려감)
+- **남은 확인**: 판매 0건 · 다음 번호 **25호**.
 
 ---
 
@@ -141,7 +142,7 @@
 - 채널: <https://www.youtube.com/@simonlee6146>
 - 2026-12-16 실측: 구독자 34명 · 영상 162편 · 신규 영상 조회 1–4회 → 병목은 콘텐츠 양이 아니라 **배급과 착지점**
 - 채널 소개·쇼츠 고정댓글·Payhip 무료팩 설명에 Payhip 링크 연결됨
-- 쇼츠 1–6호는 국문·지역 소재 일반 쇼츠, **7–17호·19–24호는 Payhip 7–23호 유입용 영어 쇼츠**, **18호는 클리핑 스타일(3초 후킹·빠른 컷·큰 자막·프로필 CTA) 29.80초** (1080×1920 · 30fps · AI 사용 라벨 '예' · 맞춤 썸네일 · 설명란·고정댓글 링크)
+- 쇼츠 1–6호는 국문·지역 소재 일반 쇼츠, **7–17호·19–25호는 Payhip 7–24호 유입용 영어 쇼츠**, **18호는 클리핑 스타일(3초 후킹·빠른 컷·큰 자막·프로필 CTA) 29.80초** (1080×1920 · 30fps · AI 사용 라벨 '예' · 맞춤 썸네일 · 설명란·고정댓글 링크)
 
 | 쇼츠 | 링크 | 연결 Payhip | 메모 |
 |---:|---|---|---|
@@ -163,6 +164,7 @@
 | 22 | <https://youtube.com/shorts/RCb1eirRzU8> | 21호 Family Caregiver & Elder Care Tracker | **40.2초** · "Medicare Paid $30,378 — Why Do You Still Owe $2,476? Family Caregiver Tracker 2027 #shorts" (90자) · 10컷(3.4초 후킹 "$69,827 / in bills. What did Medicare allow?") · Achird 내레이션(36.67초) + AI BGM · −16.2 LUFS·피크 −1.4 dBTP · 1080×1920 30fps · 설명란 **4,680자**(링크 6줄 각 줄 분리: 21호 89lsL·20호 WoOxP·19호 7PgXI·번들 4hfSl·무료 bDuH4·스토어) · 태그 14개(220/500) · 고정댓글 1,131자(`@simonlee6146님이 고정함`) · AI 사용 라벨 '예' · 2026-12-22 04:47 KST 공개 게시(Studio 목록 공개·조회 0 확인) · 증빙 `payhip_store/evidence/yt-shorts22-{published,studio-public,pinned-comment,watch}-2026-12-22.png` · 제작 `work_shorts_caregiver_2027/` |
 | 23 | <https://youtube.com/shorts/btJjSS2slLw> | 22호 Small Business Quarterly Tax & Deduction Tracker | **41.7초** · "You Paid the IRS $7,600 — But the Safe Harbor Wanted $7,964. Quarterly Tax Tracker 2027 #shorts" (95자) · 10컷(3.4초 후킹 "$124,900 / in invoices. Then came the tax.") · Achird 내레이션(41.4초) + AI BGM · −16.2 LUFS·피크 −1.3 dBTP · 1080×1920 30fps · 설명란 **3,816자**(Payhip 22호 E24Y3·스토어 링크 포함) · 태그 15개 · 고정댓글 `@simonlee6146님이 고정함`(22호 E24Y3 · 21호 89lsL · 20호 WoOxP · 8호 Zedy1 · 11호 47H5n · 번들 4hfSl · 무료팩 bDuH4 · 스토어) · AI 사용 라벨 '예' · 2026-12-23 11:08 KST 공개 게시 · 증빙 `payhip_store/evidence/yt-shorts23-{published,studio-public,pinned-comment,watch}-2026-12-23.png` · 제작 `work_shorts_qtax_2027/` |
 | 24 | <https://youtube.com/shorts/KlJx0bUqLPg> | 23호 Creator Income & Brand Deal Tracker | **66.3초** · "A $500 Brand Offer — Her Rate Card Said $2,279. Creator Income Tracker 2027 #shorts" (83자) · 11컷(5.3초 후킹 "$500 / The brand offered $500. Her rate card said $2,279.") · Achird 내레이션(59초, speech 명령) + AI BGM(루프) · −15.8 LUFS · 1080×1920 30fps · 설명란 **3,759자**(YouTube 5,000자 제한으로 축약·Payhip 23호 gH8vc·스토어 링크 포함) · 태그 15개 · 고정댓글 1,305자(`@simonlee6146님이 고정함`: 23호 gH8vc · 22호 E24Y3 · 20호 WoOxP · 8호 Zedy1 · 번들 4hfSl · 무료팩 bDuH4 · 스토어) · AI 사용 라벨 '예' · 2026-12-26 01:44 KST 공개 게시 · 증빙 `payhip_store/evidence/yt-shorts24-{published,pinned-comment}-2026-12-26.png` · 제작 `work_shorts_creator_2027/` |
+| 25 | <https://youtube.com/shorts/OCrvSpc21jQ> | 24호 Freelance Client & Project CRM | **74.1초(1:15)** · "$95/Hour? The Math Said $140. Freelance Client & Project CRM 2027 #shorts" (73자) · 11컷(3.9초 후킹 "$95 / The studio charged $95/hour. The math said $140.") · Achird 내레이션(72.75초, speech 명령) + AI BGM(루프) · 1080×1920 30fps · 설명란 **4,339/5,000자**(24호 6vuWl 링크 포함 · 23·22·8호·번들·무료팩·스토어) · 태그 14개 · AI 사용 예 · 아동용 아님 · 유료 프로모션 없음 · 2026-12-26 17:48 KST 공개 · 고정댓글(@simonlee6146 고정) · 증빙 `payhip_store/evidence/yt-shorts25-published-2026-12-26.png` · `yt-shorts25-pinned-comment-2026-12-26.png` |
 
 - 그 밖의 영어 쇼츠 1편: <https://youtube.com/shorts/n2F9LPJjusc> ("Your 2027 goals won't fail in January…", 플래너 유입) · 유튜브 커뮤니티 게시물 1편
 
@@ -204,6 +206,13 @@
 - 9:16 · 커스텀 커버 `work_shorts_creator_2027/out/thumbnail_1080x1920.png` · 캡션 1,845/2,200자(`work_shorts_creator_2027/instagram_caption.txt`, 링크 6개·해시태그 14개, 레이트카드 $2,278.60·연체 $3,250·세금 $3,657.40 수치 포함) · **AI 레이블 추가 ON** → 릴스 페이지 「AI 콘텐츠」 배지 표시 확인
 - 게시 완료 「릴스가 공유되었습니다」(01:49 KST 확인)
 - 증빙: `payhip_store/evidence/ig-reels24-reel-2026-12-26.png`(게시된 릴스 페이지·AI 콘텐츠 배지·캡션) · `ig-reels24-shared-2026-12-26.png`(릴스가 공유되었습니다)
+
+### 3-6. 영어 쇼츠 25호 Instagram 릴스 동시 공개 (2026-12-26 17:53 KST)
+
+- **Instagram `@leesunkeun1001` 릴스**: <https://www.instagram.com/reel/DhZ96xERn1J/> (게시물 ID `DhZ96xERn1J`) — 쇼츠 25호와 같은 영상 `work_shorts_crm_2027/out/final_ig.mp4` (1080×1920, 74.1초, 8,664,147 B 경량 재인코딩본; 유튜브 업로드본 `final_yt.mp4` 18,451,644 B)
+- 9:16 · 커스텀 커버 `work_shorts_crm_2027/out/thumbnail_1080x1920.png` · 캡션 2,090/2,200자(`work_shorts_crm_2027/instagram_caption.txt`, 링크 5개·해시태그 15개, 시급 $140.24 vs $95·미수 $8,350·초과 26h $3,020·세금 $19,906.28 수치 포함) · **AI 레이블 추가 ON** → 릴스 페이지 「AI 콘텐츠」 배지 표시 확인
+- 게시 완료 「릴스가 공유되었습니다」(17:53 KST 확인)
+- 증빙: `payhip_store/evidence/ig-reels25-reel-2026-12-26.png`(게시된 릴스 페이지·AI 콘텐츠 배지·캡션) · `ig-reels25-shared-2026-12-26.png`(릴스가 공유되었습니다)
 
 ---
 
